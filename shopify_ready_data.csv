@@ -1,0 +1,7 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Price
+apple-iphone-15-pro,Apple Iphone 15 Pro,This is a great phone.,Apple,Electronics,"phone, smartphone",True,,Blue,IP15PB-001,200,shopify,0,1299.00
+samsung-galaxy-s24-ultra,Samsung Galaxy S24 Ultra,Another fantastic smartphone.,Samsung,Electronics,"phone, smartphone",True,128GB,Black,SGS24UBK-001,230,shopify,10,1199.95
+google-pixel-8-pro,Google Pixel 8 Pro,High-end camera phone.,Google,Electronics,"phone, smartphone",False,256GB,Obsidian,GP8PO-001,210,shopify,0,899.50
+sony-wh-1000xm5,Sony Wh-1000Xm5,Top-tier noise-cancelling headphones.,Sony,Audio,"headphones, audio",True,,Black,SWH1KM5BK-001,250,shopify,15,349.99
+dyson-v15-detect,Dyson V15 Detect,Powerful cordless vacuum.,Dyson,Home Appliances,"vacuum, home",True,Absolute,Gold,DV15DAG-001,3000,shopify,20,699.99
+amazon-echo-dot,Amazon Echo Dot,Smart speaker.,Amazon,Smart Home,"speaker, smart home",True,5th Gen,Charcoal,AED5GC-001,300,shopify,0,59.99
