@@ -23,4 +23,3 @@ This project features a **Python-based automation script** that leverages the `p
 - **After:** A clean, platform-compliant CSV ready for instant bulk upload.
 
 ---
-*Developed by a Technical E-commerce Specialist focused on bridging the gap between business operations and automation.*
